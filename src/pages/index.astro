@@ -1,0 +1,1070 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+<Layout>
+
+<!-- NAV -->
+<nav id="main-nav">
+  <div class="nav-inner">
+    <a href="#" class="logo">aerofy<span>.</span></a>
+    <div class="nav-links">
+      <a href="#features">Features</a>
+      <a href="#specs">Specs</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#support">Support</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+      <a href="#buy" class="nav-cta">Buy Now</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO PIN TRIGGER -->
+<div id="hero-pin-trigger">
+  <section id="hero">
+    <canvas id="hero-canvas"></canvas>
+    <div class="tech-corner tl">AEROFY / DC-20<br>DUAL-CORE SYSTEM<br>REV 2026.05</div>
+    <div class="tech-corner tr">HEPA CLASS H13<br>R290 / 54g<br>IEC 60335-2-40</div>
+    <div class="tech-corner bl">20L/DAY · 330W<br>≤43dB(A) · 30m²</div>
+    <div class="tech-corner br">MADE FOR<br>SOUTHEAST ASIA<br>SGP · MYS · THA</div>
+    <div class="hero-overlay">
+      <div class="hero-text-wrap">
+        <div class="hero-badge" id="hero-badge">2-in-1 Technology</div>
+        <h1 class="hero-title" id="hero-title">DualCore <em>20</em></h1>
+        <p class="hero-sub" id="hero-sub">One machine that dehumidifies and purifies.<br>Engineered for spaces that demand both.</p>
+        <div class="hero-actions" id="hero-actions">
+          <a href="#buy" class="btn-primary">Shop Now →</a>
+          <a href="#features" class="btn-secondary">Explore Features</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-mid-tagline" id="hero-mid">
+      <p>Dry air. Clean air. <em style="color:var(--accent)">One machine.</em></p>
+    </div>
+    <div class="hero-end-details" id="hero-end">
+      <div class="detail-block">
+        <div class="detail-label">Product</div>
+        <div class="detail-value">Aerofy<br>DualCore 20</div>
+        <div class="detail-specs">
+          <span>20L / day extraction</span>
+          <span>HEPA H13 filtration</span>
+          <span>≤43 dB(A) operation</span>
+        </div>
+      </div>
+      <div class="detail-block" style="text-align:right">
+        <div class="detail-label">Specifications</div>
+        <div class="detail-value">330W<br>30m² cover</div>
+        <div class="detail-specs" style="align-items:flex-end">
+          <span>R290 refrigerant</span>
+          <span>4.5L water tank</span>
+          <span>Wi-Fi smart control</span>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+<!-- /HERO PIN TRIGGER -->
+
+<!-- STATS BAR -->
+<section class="stats-bar">
+  <div class="stats-inner">
+    <div class="stat">
+      <div class="stat-value">20L</div>
+      <div class="stat-label">Per Day</div>
+    </div>
+    <div class="stat">
+      <div class="stat-value">≤43dB</div>
+      <div class="stat-label">Whisper Quiet</div>
+    </div>
+    <div class="stat">
+      <div class="stat-value">330W</div>
+      <div class="stat-label">Efficient</div>
+    </div>
+    <div class="stat">
+      <div class="stat-value">30m²</div>
+      <div class="stat-label">Coverage</div>
+    </div>
+  </div>
+</section>
+
+<!-- 2-IN-1 SECTION -->
+<section class="dual-section" id="features">
+  <div class="section-tag">Why DualCore</div>
+  <div class="section-title">Two systems.<br>One seamless machine.</div>
+  <p class="section-sub">Most homes fight two problems separately — damp air and dirty air. DualCore 20 solves both in a single, compact footprint.</p>
+
+  <div class="dual-grid">
+    <div class="dual-card">
+      <div class="dual-icon">💧</div>
+      <h3>Compressor Dehumidification</h3>
+      <p>A high-efficiency rotary compressor extracts up to 20 litres of moisture daily, preventing mould growth, condensation damage, and musty odours. The 4.5L tank means fewer emptying trips, and the continuous drain option lets it run unattended around the clock.</p>
+    </div>
+    <div class="dual-card">
+      <div class="dual-icon">🌀</div>
+      <h3>HEPA Air Purification</h3>
+      <p>An integrated HEPA filter captures 99.97% of airborne particles down to 0.3 microns — dust, pollen, pet dander, smoke. Paired with negative ion generation, it actively neutralises odours and volatile organic compounds for measurably cleaner air.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES SECTION -->
+<section class="features-section">
+  <div class="features-inner">
+    <div class="section-tag">Features</div>
+    <div class="section-title">Thoughtfully engineered,<br>effortlessly smart.</div>
+    <p class="section-sub">Every detail is designed to disappear into your daily life — working quietly, efficiently, and intelligently in the background.</p>
+
+    <div class="features-grid">
+      <div class="feature-card" data-progress="88">
+        <div class="feature-icon">🤫</div>
+        <h3>Library-Quiet Operation</h3>
+        <p>At ≤43 dB(A), the DualCore 20 is quieter than a whispered conversation. Sleep, work, or relax without distraction.</p>
+        <div class="feature-progress"><div class="feature-progress-fill"></div></div>
+      </div>
+      <div class="feature-card" data-progress="96">
+        <div class="feature-icon">🌿</div>
+        <h3>Eco-Friendly Refrigerant</h3>
+        <p>R290 refrigerant with near-zero global warming potential. Just 54g charge — responsible performance without compromise.</p>
+        <div class="feature-progress"><div class="feature-progress-fill"></div></div>
+      </div>
+      <div class="feature-card" data-progress="100">
+        <div class="feature-icon">⏱️</div>
+        <h3>24-Hour Timer</h3>
+        <p>Set it and forget it. Program on/off cycles to match your schedule and save energy when you're away.</p>
+        <div class="feature-progress"><div class="feature-progress-fill"></div></div>
+      </div>
+      <div class="feature-card" data-progress="82">
+        <div class="feature-icon">📱</div>
+        <h3>Wi-Fi Smart Control</h3>
+        <p>Monitor humidity levels, adjust settings, and receive alerts from anywhere via the Aerofy companion app.</p>
+        <div class="feature-progress"><div class="feature-progress-fill"></div></div>
+      </div>
+      <div class="feature-card" data-progress="91">
+        <div class="feature-icon">✋</div>
+        <h3>Intelligent Touch Panel</h3>
+        <p>A sleek top-mounted touch interface with LED display shows real-time humidity. No buttons — just tap and go.</p>
+        <div class="feature-progress"><div class="feature-progress-fill"></div></div>
+      </div>
+      <div class="feature-card" data-progress="78">
+        <div class="feature-icon">⚡</div>
+        <h3>Negative Ion Generator</h3>
+        <p>Releases millions of negative ions to bind with airborne pollutants, actively freshening the room beyond passive filtration.</p>
+        <div class="feature-progress"><div class="feature-progress-fill"></div></div>
+      </div>
+    </div>
+
+    <!-- SCRAMBLE QUOTE -->
+    <div class="scramble-quote" id="scramble-quote">The air you breathe is the <em>environment you live in.</em></div>
+
+    <!-- STATS STRIP -->
+    <div class="stats-strip">
+      <div class="stats-strip-item">
+        <div class="stats-strip-value" data-target="99.97" data-decimals="2" data-suffix="%">99.97%</div>
+        <div class="stats-strip-label">HEPA Filtration</div>
+      </div>
+      <div class="stats-strip-item">
+        <div class="stats-strip-value" data-target="1240" data-suffix="+">1240+</div>
+        <div class="stats-strip-label">Verified Reviews</div>
+      </div>
+      <div class="stats-strip-item">
+        <div class="stats-strip-value" data-target="20000" data-suffix="h+">20000h+</div>
+        <div class="stats-strip-label">Compressor Life</div>
+      </div>
+      <div class="stats-strip-item">
+        <div class="stats-strip-value" data-target="5" data-suffix="yr">5yr</div>
+        <div class="stats-strip-label">Warranty</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- BUILD QUALITY SECTION -->
+<section class="build-section" id="build">
+  <div class="section-tag">Craftsmanship</div>
+  <div class="section-title">Built to last.<br><em style="font-family:var(--font-display);color:var(--accent);">Designed to blend in.</em></div>
+  <p class="section-sub">Premium materials and considered engineering — the DualCore 20 is an appliance you won't want to hide.</p>
+
+  <div class="build-grid">
+    <div class="build-list">
+      <div class="build-item">
+        <div class="build-num">01</div>
+        <div>
+          <h4>Dual-Texture Shell</h4>
+          <p>A matte-white ABS polymer body meets a woven-fabric acoustic grille on top. The contrast is intentional — the fabric dampens compressor harmonics while adding a warm, textile softness to a tech product. The white body resists yellowing with UV-stabilised pigments.</p>
+        </div>
+      </div>
+      <div class="build-item">
+        <div class="build-num">02</div>
+        <div>
+          <h4>Brand-Name Compressor</h4>
+          <p>The heart of any dehumidifier is its compressor. DualCore 20 uses a renowned-brand rotary compressor rated for 20,000+ hours of continuous operation. Vibration-dampening mounts isolate mechanical noise from the chassis, contributing to its ≤43 dB rating.</p>
+        </div>
+      </div>
+      <div class="build-item">
+        <div class="build-num">03</div>
+        <div>
+          <h4>Flush-Fit Touch Panel</h4>
+          <p>The capacitive touch panel sits flush with the top surface — no raised buttons to collect dust. A recessed LED display shows humidity percentage through the panel surface using translucent-injection technology, only visible when illuminated.</p>
+        </div>
+      </div>
+      <div class="build-item">
+        <div class="build-num">04</div>
+        <div>
+          <h4>Easy-Glide Casters</h4>
+          <p>Four omnidirectional casters with rubberised treads let you roll the 12.5 kg unit across hardwood, tile, or carpet without scuffing. Lock-free design keeps movement effortless.</p>
+        </div>
+      </div>
+      <div class="build-item">
+        <div class="build-num">05</div>
+        <div>
+          <h4>Side-Access Water Tank</h4>
+          <p>The 4.5L tank slides out from the side panel with a single-hand pull. An integrated water-level window and full-tank indicator LED mean you always know exactly when it needs emptying — or connect a drain hose for fully hands-free operation.</p>
+        </div>
+      </div>
+    </div>
+    <div style="position:sticky;top:120px;">
+      <img id="build-img" src="/frames/frame_0040.jpg" alt="DualCore 20 build detail" style="width:100%;max-width:440px;border-radius:var(--radius);filter:drop-shadow(0 20px 60px rgba(0,0,0,0.4));opacity:0;" />
+    </div>
+  </div>
+</section>
+
+<!-- SPECS SECTION -->
+<section class="specs-section" id="specs">
+  <div class="specs-inner">
+    <div class="section-tag">Specifications</div>
+    <div class="section-title">The numbers that matter.</div>
+    <p class="section-sub">Full technical details for the Aerofy DualCore 20.</p>
+
+    <div class="specs-table">
+      <div class="spec-row"><span class="spec-label">Dehumidification Capacity</span><span class="spec-value">20 L/day (at 30°C, 80% RH)</span></div>
+      <div class="spec-row"><span class="spec-label">Power Supply</span><span class="spec-value">AC 220–240V / 50Hz</span></div>
+      <div class="spec-row"><span class="spec-label">Power Consumption</span><span class="spec-value">330W</span></div>
+      <div class="spec-row"><span class="spec-label">Water Tank Capacity</span><span class="spec-value">4.5 L</span></div>
+      <div class="spec-row"><span class="spec-label">Noise Level</span><span class="spec-value">≤ 43 dB(A)</span></div>
+      <div class="spec-row"><span class="spec-label">Refrigerant</span><span class="spec-value">R290 / 54g charge</span></div>
+      <div class="spec-row"><span class="spec-label">Working Temperature</span><span class="spec-value">5 – 35°C</span></div>
+      <div class="spec-row"><span class="spec-label">Recommended Room Size</span><span class="spec-value">20 – 30 m² (ceiling height 2.6m)</span></div>
+      <div class="spec-row"><span class="spec-label">Filtration</span><span class="spec-value">HEPA + Negative Ion</span></div>
+      <div class="spec-row"><span class="spec-label">Smart Control</span><span class="spec-value">Wi-Fi App (optional)</span></div>
+      <div class="spec-row"><span class="spec-label">Timer</span><span class="spec-value">24-hour programmable</span></div>
+      <div class="spec-row"><span class="spec-label">Dimensions (W×D×H)</span><span class="spec-value">305 × 235 × 495 mm</span></div>
+      <div class="spec-row"><span class="spec-label">Net Weight</span><span class="spec-value">12.5 kg</span></div>
+      <div class="spec-row"><span class="spec-label">Package Dimensions</span><span class="spec-value">351 × 281 × 525 mm</span></div>
+      <div class="spec-row"><span class="spec-label">Gross Weight</span><span class="spec-value">13.5 kg</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- SMART CONTROL SECTION -->
+<section class="smart-section" id="smart">
+  <div class="section-tag">Connected Living</div>
+  <div class="section-title">Your home, your rules.<br>From anywhere.</div>
+  <p class="section-sub">The optional Aerofy app puts full control in your pocket — monitor, schedule, and automate.</p>
+
+  <div class="smart-grid">
+    <div class="smart-feature">
+      <h3>📊 Real-Time Humidity Monitor</h3>
+      <p>See current humidity readings on your phone. Set target levels and the DualCore auto-adjusts fan speed and compressor cycling to hold them steady.</p>
+    </div>
+    <div class="smart-feature">
+      <h3>🔔 Smart Alerts</h3>
+      <p>Get notified when the tank is full, the filter needs cleaning, or humidity spikes beyond your set threshold. Stay ahead without checking the unit.</p>
+    </div>
+    <div class="smart-feature">
+      <h3>📅 Weekly Scheduling</h3>
+      <p>Create custom schedules — run at full power during the day while you're out, switch to quiet mode at night. Different profiles for weekdays and weekends.</p>
+    </div>
+    <div class="smart-feature">
+      <h3>📈 Usage Analytics</h3>
+      <p>Track energy consumption, water extraction trends, and filter lifespan over time. Understand your home's humidity patterns seasonally.</p>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS SECTION -->
+<section class="reviews-section" id="reviews">
+  <div class="section-tag">Reviews</div>
+  <div class="section-title">Trusted by homeowners<br>across the region.</div>
+  <p class="section-sub">Real feedback from real customers who made the switch to DualCore.</p>
+
+  <div class="reviews-grid">
+    <div class="review-card">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">"Living in Singapore, humidity is a constant battle. The DualCore 20 brought our bedroom down from 82% to 55% overnight. The HEPA filter is a bonus — we noticed less dust on surfaces within a week."</p>
+      <div class="review-author">
+        <div class="review-avatar">M</div>
+        <div>
+          <div class="review-name">Michelle T.</div>
+          <div class="review-meta">Singapore · Verified Purchase</div>
+        </div>
+      </div>
+    </div>
+    <div class="review-card">
+      <div class="review-stars">★★★★★</div>
+      <p class="review-text">"I was running a separate dehumidifier and air purifier — two machines, two power bills. This replaced both. The noise level is genuinely impressive, can't hear it from the next room."</p>
+      <div class="review-author">
+        <div class="review-avatar">R</div>
+        <div>
+          <div class="review-name">Ryan K.</div>
+          <div class="review-meta">Kuala Lumpur · Verified Purchase</div>
+        </div>
+      </div>
+    </div>
+    <div class="review-card">
+      <div class="review-stars">★★★★☆</div>
+      <p class="review-text">"Elegant design that doesn't look like a typical appliance. The fabric top panel is a nice touch. Wi-Fi app works well — I schedule it to run while I'm at the office. Only wish the tank were a bit bigger."</p>
+      <div class="review-author">
+        <div class="review-avatar">J</div>
+        <div>
+          <div class="review-name">Jenny L.</div>
+          <div class="review-meta">Bangkok · Verified Purchase</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="reviews-summary">
+    <div class="reviews-big-score">4.8</div>
+    <div class="reviews-summary-text">
+      <strong>Excellent</strong>
+      Based on 1,240+ verified reviews
+    </div>
+    <div class="review-bar-container">
+      <div class="review-bar-row">
+        <span class="review-bar-label">5</span>
+        <div class="review-bar"><div class="review-bar-fill" data-width="82"></div></div>
+        <span class="review-bar-count">82%</span>
+      </div>
+      <div class="review-bar-row">
+        <span class="review-bar-label">4</span>
+        <div class="review-bar"><div class="review-bar-fill" data-width="12"></div></div>
+        <span class="review-bar-count">12%</span>
+      </div>
+      <div class="review-bar-row">
+        <span class="review-bar-label">3</span>
+        <div class="review-bar"><div class="review-bar-fill" data-width="4"></div></div>
+        <span class="review-bar-count">4%</span>
+      </div>
+      <div class="review-bar-row">
+        <span class="review-bar-label">2</span>
+        <div class="review-bar"><div class="review-bar-fill" data-width="1"></div></div>
+        <span class="review-bar-count">1%</span>
+      </div>
+      <div class="review-bar-row">
+        <span class="review-bar-label">1</span>
+        <div class="review-bar"><div class="review-bar-fill" data-width="1"></div></div>
+        <span class="review-bar-count">1%</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SUPPORT / WARRANTY SECTION -->
+<section class="support-section" id="support">
+  <div class="support-inner">
+    <div class="section-tag">Support &amp; Warranty</div>
+    <div class="section-title">5-year warranty.<br>Peace of mind, built in.</div>
+    <p class="section-sub">Every DualCore 20 is backed by a comprehensive 5-year manufacturer warranty — because confidence in your purchase shouldn't expire in twelve months.</p>
+
+    <div class="support-hero">
+      <div id="warranty-badge" class="warranty-badge">
+        <div class="warranty-ring"></div>
+        <div class="warranty-ring"></div>
+        <div class="warranty-ring"></div>
+        <div class="warranty-center">
+          <div class="warranty-number">5</div>
+          <div class="warranty-unit">Year Warranty</div>
+        </div>
+      </div>
+      <div id="warranty-items">
+        <div style="display:flex;flex-direction:column;gap:20px;">
+          <div class="support-build-item">
+            <div class="build-num">✓</div>
+            <div>
+              <h4>Compressor — 5 Years</h4>
+              <p>Full coverage on the core compressor unit, including defects in materials and workmanship.</p>
+            </div>
+          </div>
+          <div class="support-build-item">
+            <div class="build-num">✓</div>
+            <div>
+              <h4>Electronics &amp; Sensors — 3 Years</h4>
+              <p>Touch panel, humidity sensors, Wi-Fi module, and control board covered for three years.</p>
+            </div>
+          </div>
+          <div class="support-build-item">
+            <div class="build-num">✓</div>
+            <div>
+              <h4>Body &amp; Accessories — 2 Years</h4>
+              <p>Chassis, water tank, casters, and HEPA filter housing covered against manufacturing defects.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="support-cards">
+      <div class="support-card">
+        <div class="support-card-icon">📦</div>
+        <h4>Free Replacement Parts</h4>
+        <p>Defective components are shipped free of charge within the warranty period. No repair fees, no hidden costs.</p>
+      </div>
+      <div class="support-card">
+        <div class="support-card-icon">🔧</div>
+        <h4>Authorised Service Network</h4>
+        <p>Our network of certified technicians across Southeast Asia ensures fast, professional repairs close to you.</p>
+      </div>
+      <div class="support-card">
+        <div class="support-card-icon">💬</div>
+        <h4>Dedicated Support Line</h4>
+        <p>Reach our product specialists via live chat, email, or phone. Average response time under 4 hours during business days.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ SECTION -->
+<section class="faq-section" id="faq">
+  <div style="text-align:center;">
+    <div class="section-tag" style="justify-content:center;">FAQ</div>
+    <div class="section-title">Questions? Answered.</div>
+    <p class="section-sub" style="margin:0 auto;">Everything you need to know about the DualCore 20.</p>
+  </div>
+
+  <div class="faq-list">
+    <div class="faq-item">
+      <button class="faq-question" onclick="this.parentElement.classList.toggle('open')">
+        Can I use the dehumidifier and air purifier functions separately?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">Yes. The HEPA filter and negative ion generator work passively as air circulates through the unit, so they're always active when the fan is running. You can set the dehumidifier to a target humidity level — once reached, the compressor stops but the fan continues circulating and filtering air.</div>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question" onclick="this.parentElement.classList.toggle('open')">
+        How often do I need to replace the HEPA filter?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">We recommend replacing the HEPA filter every 6–12 months depending on usage and air quality. The Aerofy app tracks filter life and will alert you when it's time. Replacement filters are available on our website and through authorised retailers.</div>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question" onclick="this.parentElement.classList.toggle('open')">
+        What is R290 refrigerant and is it safe?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">R290 (propane) is a natural refrigerant with a Global Warming Potential (GWP) of just 3, compared to over 1,400 for older R410A. The DualCore 20 uses only 54g — well within international safety standards (IEC 60335-2-40). It's the same refrigerant used by leading European appliance brands.</div>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question" onclick="this.parentElement.classList.toggle('open')">
+        Can I drain the water continuously without emptying the tank?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">Absolutely. The DualCore 20 includes a continuous drain port at the rear. Attach a standard drain hose (not included) and route it to a floor drain or bucket for unattended 24/7 operation — ideal for basements, storage rooms, or vacation homes.</div>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question" onclick="this.parentElement.classList.toggle('open')">
+        What room size is the DualCore 20 suitable for?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">The DualCore 20 is rated for rooms between 20–30 m² with a standard ceiling height of 2.6m. For larger open-plan spaces, we recommend positioning the unit centrally or considering two units for optimal coverage.</div>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question" onclick="this.parentElement.classList.toggle('open')">
+        Does it work in cold temperatures?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">Yes. The DualCore 20 operates in temperatures as low as 5°C, with automatic defrost to prevent ice buildup on the evaporator coils. It's suitable for unheated garages, laundry rooms, and cool basements in temperate climates.</div>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question" onclick="this.parentElement.classList.toggle('open')">
+        Is the Wi-Fi control feature included or an add-on?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">Wi-Fi smart control is available as an optional module. The standard unit features the full intelligent touch panel with LED display, 24-hour timer, and all core functions. The Wi-Fi module can be factory-installed or added later, depending on your region.</div>
+      </div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-question" onclick="this.parentElement.classList.toggle('open')">
+        What does the 5-year warranty cover?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <div class="faq-answer-inner">The compressor is covered for the full 5 years. Electronics and sensors are covered for 3 years, and the body and accessories for 2 years. All warranty claims include free replacement parts and labour. See our Support section above for full details.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section class="contact-section" id="contact">
+  <div class="contact-inner">
+    <div class="contact-info">
+      <h3>Let's talk.</h3>
+      <p>Whether you're a distributor, retailer, or homeowner with questions — we'd love to hear from you. Our team typically responds within one business day.</p>
+
+      <div class="contact-channels">
+        <div class="contact-channel">
+          <div class="contact-channel-icon">✉️</div>
+          <div>
+            <div class="contact-channel-label">Email</div>
+            <div class="contact-channel-value">hello@aerofy.com</div>
+          </div>
+        </div>
+        <div class="contact-channel">
+          <div class="contact-channel-icon">📞</div>
+          <div>
+            <div class="contact-channel-label">Phone</div>
+            <div class="contact-channel-value">+65 6XXX XXXX</div>
+          </div>
+        </div>
+        <div class="contact-channel">
+          <div class="contact-channel-icon">💬</div>
+          <div>
+            <div class="contact-channel-label">Live Chat</div>
+            <div class="contact-channel-value">Available Mon–Fri, 9am–6pm SGT</div>
+          </div>
+        </div>
+        <div class="contact-channel">
+          <div class="contact-channel-icon">📍</div>
+          <div>
+            <div class="contact-channel-label">Office</div>
+            <div class="contact-channel-value">Singapore</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="contact-form">
+      <h4>Send us a message</h4>
+      <div class="form-row">
+        <div class="form-group">
+          <label>First Name</label>
+          <input type="text" placeholder="John">
+        </div>
+        <div class="form-group">
+          <label>Last Name</label>
+          <input type="text" placeholder="Doe">
+        </div>
+      </div>
+      <div class="form-group">
+        <label>Email</label>
+        <input type="email" placeholder="john@example.com">
+      </div>
+      <div class="form-group">
+        <label>I am a...</label>
+        <select>
+          <option value="">Select one</option>
+          <option value="consumer">Homeowner / Consumer</option>
+          <option value="distributor">Distributor</option>
+          <option value="retailer">Retailer</option>
+          <option value="press">Press / Media</option>
+          <option value="other">Other</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label>Message</label>
+        <textarea placeholder="Tell us how we can help..."></textarea>
+      </div>
+      <button class="btn-primary form-submit">Send Message →</button>
+    </div>
+  </div>
+</section>
+
+<!-- CTA SECTION -->
+<section class="cta-section" id="buy">
+  <div class="cta-glow"></div>
+  <div class="cta-inner">
+    <div class="section-tag" style="justify-content:center;">Get Yours</div>
+    <div class="section-title">Breathe the difference.</div>
+    <p class="section-sub">Dry air. Clean air. One machine. Order your Aerofy DualCore 20 today.</p>
+    <div class="cta-actions">
+      <a href="#" class="btn-primary">Order Now →</a>
+      <a href="#" class="btn-secondary">Contact Sales</a>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-copy">© 2026 Aerofy. All rights reserved.</div>
+    <div class="footer-links">
+      <a href="#">Privacy Policy</a>
+      <a href="#">Warranty</a>
+      <a href="#">Support</a>
+      <a href="#">Press Kit</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+  import { gsap } from 'gsap';
+  import { ScrollTrigger } from 'gsap/ScrollTrigger';
+  gsap.registerPlugin(ScrollTrigger);
+
+  // ─── A. FRAME PRELOADING ───
+  const TOTAL_FRAMES = 81;
+  const frames: HTMLImageElement[] = [];
+  let loadedCount = 0;
+  let currentFrame = 0;
+
+  const canvas = document.getElementById('hero-canvas') as HTMLCanvasElement;
+  const ctx = canvas.getContext('2d') as CanvasRenderingContext2D;
+
+  function padNum(n: number, digits: number): string {
+    return String(n).padStart(digits, '0');
+  }
+
+  function resizeCanvas() {
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+    if (frames[currentFrame] && frames[currentFrame].complete) {
+      drawFrame(currentFrame);
+    }
+  }
+
+  function drawFrame(index: number) {
+    const img = frames[index];
+    if (!img || !img.complete || img.naturalWidth === 0) return;
+    const cw = canvas.width;
+    const ch = canvas.height;
+    const iw = img.naturalWidth;
+    const ih = img.naturalHeight;
+    const scale = Math.max(cw / iw, ch / ih);
+    const dw = iw * scale;
+    const dh = ih * scale;
+    const dx = (cw - dw) / 2;
+    const dy = (ch - dh) / 2;
+    ctx.clearRect(0, 0, cw, ch);
+    ctx.drawImage(img, dx, dy, dw, dh);
+  }
+
+  // Preload all frames
+  for (let i = 1; i <= TOTAL_FRAMES; i++) {
+    const img = new Image();
+    img.src = `/frames/frame_${padNum(i, 4)}.jpg`;
+    img.onload = () => {
+      loadedCount++;
+      if (i === 1) {
+        resizeCanvas();
+        drawFrame(0);
+      }
+    };
+    frames.push(img);
+  }
+
+  window.addEventListener('resize', resizeCanvas);
+  resizeCanvas();
+
+  // ─── B. NAV HIDE/SHOW ───
+  const nav = document.getElementById('main-nav') as HTMLElement;
+  let lastScrollY = 0;
+
+  ScrollTrigger.create({
+    start: 0,
+    end: 99999,
+    onUpdate: () => {
+      const sy = window.scrollY;
+      if (sy > 80 && sy > lastScrollY) {
+        nav.classList.add('nav-hidden');
+      } else {
+        nav.classList.remove('nav-hidden');
+      }
+      lastScrollY = sy;
+    }
+  });
+
+  // ─── C. HERO SETUP (CSS sticky + 400vh wrapper) ───
+  const heroPin = document.getElementById('hero-pin-trigger') as HTMLElement;
+  const heroSection = document.getElementById('hero') as HTMLElement;
+
+  heroPin.style.height = '400vh';
+  heroSection.style.position = 'sticky';
+  heroSection.style.top = '0';
+  heroSection.style.height = '100vh';
+
+  // ─── D. ENTRY ANIMATION ───
+  const badge = document.getElementById('hero-badge') as HTMLElement;
+  const title = document.getElementById('hero-title') as HTMLElement;
+  const sub = document.getElementById('hero-sub') as HTMLElement;
+  const actions = document.getElementById('hero-actions') as HTMLElement;
+  const midTag = document.getElementById('hero-mid') as HTMLElement;
+  const endDetails = document.getElementById('hero-end') as HTMLElement;
+
+  const entryTl = gsap.timeline({ delay: 0.2 });
+  entryTl
+    .fromTo(badge, { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.8, ease: 'power3.out' })
+    .fromTo(title, { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.8, ease: 'power3.out' }, '-=0.5')
+    .fromTo(sub, { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.8, ease: 'power3.out' }, '-=0.5')
+    .fromTo(actions, { opacity: 0, y: 30 }, { opacity: 1, y: 0, duration: 0.8, ease: 'power3.out' }, '-=0.5');
+
+  // ─── E. HERO SCROLL SCRUB ───
+  ScrollTrigger.create({
+    trigger: heroPin,
+    start: 'top top',
+    end: 'bottom bottom',
+    scrub: true,
+    onUpdate: (self) => {
+      const p = self.progress;
+
+      // 1. Frame scrub
+      const frameIdx = Math.min(Math.round(p * (TOTAL_FRAMES - 1)), TOTAL_FRAMES - 1);
+      if (frameIdx !== currentFrame) {
+        currentFrame = frameIdx;
+        drawFrame(currentFrame);
+      }
+
+      // 2. Hero text exit (0–25%)
+      const exitP = Math.min(p / 0.25, 1);
+      gsap.set(badge, { opacity: 1 - exitP, x: -120 * exitP });
+      gsap.set(title, { opacity: 1 - exitP, scale: 1 + 0.15 * exitP });
+      gsap.set(sub, { opacity: 1 - exitP, x: 120 * exitP });
+      gsap.set(actions, { opacity: 1 - exitP, y: 30 * exitP });
+
+      // 3. Mid tagline (30–70%)
+      if (p >= 0.30 && p <= 0.70) {
+        const fadeIn = Math.min((p - 0.30) / 0.20, 1);
+        const fadeOut = p > 0.55 ? 1 - Math.min((p - 0.55) / 0.15, 1) : 1;
+        gsap.set(midTag, { opacity: fadeIn * fadeOut, y: (1 - fadeIn) * 20 });
+      } else {
+        gsap.set(midTag, { opacity: 0 });
+      }
+
+      // 4. End details (78–90%)
+      if (p >= 0.78) {
+        const t = Math.min((p - 0.78) / 0.12, 1);
+        gsap.set(endDetails, { opacity: t, pointerEvents: t > 0.5 ? 'auto' : 'none' });
+      } else {
+        gsap.set(endDetails, { opacity: 0, pointerEvents: 'none' });
+      }
+    }
+  });
+
+  // ─── F. SECTION ANIMATIONS ───
+
+  // Stats bar
+  document.querySelectorAll<HTMLElement>('.stat').forEach((el, i) => {
+    gsap.fromTo(el,
+      { opacity: 0, y: 20 },
+      {
+        opacity: 1, y: 0, duration: 0.6, delay: i * 0.1,
+        scrollTrigger: { trigger: el, start: 'top 85%', toggleActions: 'play none none none' }
+      }
+    );
+  });
+
+  // Section headers
+  document.querySelectorAll<HTMLElement>('.section-tag, .section-title, .section-sub').forEach((el) => {
+    gsap.fromTo(el,
+      { opacity: 0, y: 24 },
+      {
+        opacity: 1, y: 0, duration: 0.7, ease: 'power2.out',
+        scrollTrigger: { trigger: el, start: 'top 88%', toggleActions: 'play none none none' }
+      }
+    );
+  });
+
+  // Dual cards
+  document.querySelectorAll<HTMLElement>('.dual-card').forEach((el, i) => {
+    gsap.fromTo(el,
+      { opacity: 0, y: 40 },
+      {
+        opacity: 1, y: 0, duration: 0.7, delay: i * 0.15, ease: 'power2.out',
+        scrollTrigger: { trigger: el, start: 'top 85%', toggleActions: 'play none none none' }
+      }
+    );
+  });
+
+  // Feature cards + progress bars + mouse glow
+  document.querySelectorAll<HTMLElement>('.feature-card').forEach((el, i) => {
+    gsap.fromTo(el,
+      { opacity: 0, y: 40 },
+      {
+        opacity: 1, y: 0, duration: 0.6, delay: i * 0.08, ease: 'power2.out',
+        scrollTrigger: {
+          trigger: el,
+          start: 'top 88%',
+          toggleActions: 'play none none none',
+          onEnter: () => {
+            const fill = el.querySelector<HTMLElement>('.feature-progress-fill');
+            if (fill) {
+              const progress = el.dataset.progress || '0';
+              fill.style.width = progress + '%';
+            }
+          }
+        }
+      }
+    );
+
+    // Mouse glow
+    el.addEventListener('mousemove', (e: MouseEvent) => {
+      const rect = el.getBoundingClientRect();
+      const mx = ((e.clientX - rect.left) / rect.width) * 100;
+      const my = ((e.clientY - rect.top) / rect.height) * 100;
+      el.style.setProperty('--mx', mx + '%');
+      el.style.setProperty('--my', my + '%');
+    });
+  });
+
+  // Scramble quote
+  const scrambleEl = document.getElementById('scramble-quote') as HTMLElement;
+  const originalHTML = scrambleEl.innerHTML;
+  const CHARS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789!@#$%^&*';
+  let scrambleDone = false;
+
+  function scrambleText(element: HTMLElement, finalHTML: string) {
+    // Get plain text version for scrambling
+    const tempDiv = document.createElement('div');
+    tempDiv.innerHTML = finalHTML;
+    const plainText = tempDiv.textContent || '';
+    const totalChars = plainText.length;
+    let frame = 0;
+    const totalFrames = totalChars * 3;
+
+    const interval = setInterval(() => {
+      frame++;
+      const revealCount = Math.floor((frame / totalFrames) * totalChars);
+      let result = '';
+      for (let i = 0; i < totalChars; i++) {
+        if (i < revealCount) {
+          result += plainText[i];
+        } else {
+          result += CHARS[Math.floor(Math.random() * CHARS.length)];
+        }
+      }
+      element.textContent = result;
+      if (frame >= totalFrames) {
+        clearInterval(interval);
+        element.innerHTML = finalHTML;
+      }
+    }, 30);
+  }
+
+  ScrollTrigger.create({
+    trigger: scrambleEl,
+    start: 'top 85%',
+    toggleActions: 'play none none none',
+    onEnter: () => {
+      if (!scrambleDone) {
+        scrambleDone = true;
+        scrambleEl.textContent = '';
+        scrambleText(scrambleEl, originalHTML);
+      }
+    }
+  });
+
+  // Stats strip counters
+  document.querySelectorAll<HTMLElement>('.stats-strip-item').forEach((item, i) => {
+    gsap.fromTo(item,
+      { opacity: 0 },
+      {
+        opacity: 1, duration: 0.6, delay: i * 0.1,
+        scrollTrigger: {
+          trigger: item,
+          start: 'top 85%',
+          toggleActions: 'play none none none',
+          onEnter: () => {
+            const valEl = item.querySelector<HTMLElement>('.stats-strip-value');
+            if (!valEl) return;
+            const target = parseFloat(valEl.dataset.target || '0');
+            const decimals = parseInt(valEl.dataset.decimals || '0');
+            const suffix = valEl.dataset.suffix || '';
+            const obj = { val: 0 };
+            gsap.to(obj, {
+              val: target,
+              duration: 2,
+              ease: 'power2.out',
+              onUpdate: () => {
+                valEl.textContent = obj.val.toFixed(decimals) + suffix;
+              },
+              onComplete: () => {
+                valEl.textContent = target.toFixed(decimals) + suffix;
+              }
+            });
+          }
+        }
+      }
+    );
+  });
+
+  // Build items
+  document.querySelectorAll<HTMLElement>('.build-item').forEach((el, i) => {
+    gsap.fromTo(el,
+      { opacity: 0, x: -30 },
+      {
+        opacity: 1, x: 0, duration: 0.6, delay: i * 0.1, ease: 'power2.out',
+        scrollTrigger: { trigger: el, start: 'top 88%', toggleActions: 'play none none none' }
+      }
+    );
+  });
+
+  // Build image
+  const buildImg = document.getElementById('build-img') as HTMLElement;
+  if (buildImg) {
+    gsap.fromTo(buildImg,
+      { opacity: 0 },
+      {
+        opacity: 1, duration: 0.8,
+        scrollTrigger: { trigger: buildImg, start: 'top 85%', toggleActions: 'play none none none' }
+      }
+    );
+  }
+
+  // Spec rows
+  document.querySelectorAll<HTMLElement>('.spec-row').forEach((el, i) => {
+    gsap.fromTo(el,
+      { opacity: 0, x: -20 },
+      {
+        opacity: 1, x: 0, duration: 0.5, delay: i * 0.04, ease: 'power2.out',
+        scrollTrigger: { trigger: el, start: 'top 88%', toggleActions: 'play none none none' }
+      }
+    );
+  });
+
+  // Smart features
+  document.querySelectorAll<HTMLElement>('.smart-feature').forEach((el, i) => {
+    gsap.fromTo(el,
+      { opacity: 0, y: 30 },
+      {
+        opacity: 1, y: 0, duration: 0.6, delay: i * 0.1, ease: 'power2.out',
+        scrollTrigger: { trigger: el, start: 'top 88%', toggleActions: 'play none none none' }
+      }
+    );
+  });
+
+  // Review cards
+  document.querySelectorAll<HTMLElement>('.review-card').forEach((el, i) => {
+    gsap.fromTo(el,
+      { opacity: 0, y: 40 },
+      {
+        opacity: 1, y: 0, duration: 0.7, delay: i * 0.15, ease: 'power2.out',
+        scrollTrigger: { trigger: el, start: 'top 88%', toggleActions: 'play none none none' }
+      }
+    );
+  });
+
+  // Reviews summary + bar fills
+  const reviewsSummary = document.querySelector<HTMLElement>('.reviews-summary');
+  if (reviewsSummary) {
+    gsap.fromTo(reviewsSummary,
+      { opacity: 0, y: 20 },
+      {
+        opacity: 1, y: 0, duration: 0.7,
+        scrollTrigger: {
+          trigger: reviewsSummary,
+          start: 'top 88%',
+          toggleActions: 'play none none none',
+          onEnter: () => {
+            reviewsSummary.querySelectorAll<HTMLElement>('.review-bar-fill').forEach(fill => {
+              const w = fill.dataset.width || '0';
+              fill.style.width = w + '%';
+            });
+          }
+        }
+      }
+    );
+  }
+
+  // Warranty badge
+  const warrantyBadge = document.getElementById('warranty-badge') as HTMLElement;
+  if (warrantyBadge) {
+    gsap.fromTo(warrantyBadge,
+      { opacity: 0, scale: 0.8 },
+      {
+        opacity: 1, scale: 1, duration: 0.8, ease: 'elastic.out(1, 0.5)',
+        scrollTrigger: { trigger: warrantyBadge, start: 'top 85%', toggleActions: 'play none none none' }
+      }
+    );
+  }
+
+  // Warranty items
+  const warrantyItems = document.getElementById('warranty-items') as HTMLElement;
+  if (warrantyItems) {
+    gsap.fromTo(warrantyItems,
+      { opacity: 0, x: 30 },
+      {
+        opacity: 1, x: 0, duration: 0.7, ease: 'power2.out',
+        scrollTrigger: { trigger: warrantyItems, start: 'top 85%', toggleActions: 'play none none none' }
+      }
+    );
+  }
+
+  // Support cards
+  document.querySelectorAll<HTMLElement>('.support-card').forEach((el, i) => {
+    gsap.fromTo(el,
+      { opacity: 0, y: 30 },
+      {
+        opacity: 1, y: 0, duration: 0.6, delay: i * 0.12, ease: 'power2.out',
+        scrollTrigger: { trigger: el, start: 'top 88%', toggleActions: 'play none none none' }
+      }
+    );
+  });
+
+  // FAQ items
+  document.querySelectorAll<HTMLElement>('.faq-item').forEach((el, i) => {
+    gsap.fromTo(el,
+      { opacity: 0, y: 20 },
+      {
+        opacity: 1, y: 0, duration: 0.5, delay: i * 0.07, ease: 'power2.out',
+        scrollTrigger: { trigger: el, start: 'top 90%', toggleActions: 'play none none none' }
+      }
+    );
+  });
+
+  // Contact info & form
+  const contactInfo = document.querySelector<HTMLElement>('.contact-info');
+  const contactForm = document.querySelector<HTMLElement>('.contact-form');
+  if (contactInfo) {
+    gsap.fromTo(contactInfo,
+      { opacity: 0, x: -30 },
+      {
+        opacity: 1, x: 0, duration: 0.7, ease: 'power2.out',
+        scrollTrigger: { trigger: contactInfo, start: 'top 85%', toggleActions: 'play none none none' }
+      }
+    );
+  }
+  if (contactForm) {
+    gsap.fromTo(contactForm,
+      { opacity: 0, x: 30 },
+      {
+        opacity: 1, x: 0, duration: 0.7, ease: 'power2.out',
+        scrollTrigger: { trigger: contactForm, start: 'top 85%', toggleActions: 'play none none none' }
+      }
+    );
+  }
+
+  // CTA section
+  const ctaSection = document.querySelector<HTMLElement>('.cta-section');
+  const ctaGlow = document.querySelector<HTMLElement>('.cta-glow');
+  if (ctaSection) {
+    gsap.fromTo(ctaSection,
+      { opacity: 0 },
+      {
+        opacity: 1, duration: 0.8,
+        scrollTrigger: { trigger: ctaSection, start: 'top 85%', toggleActions: 'play none none none' }
+      }
+    );
+  }
+  if (ctaGlow) {
+    gsap.to(ctaGlow, {
+      scale: 1.15, opacity: 0.7, duration: 3, repeat: -1, yoyo: true, ease: 'sine.inOut'
+    });
+  }
+
+  // ─── G. REFRESH ───
+  ScrollTrigger.refresh();
+</script>
+
+</Layout>

@@ -753,16 +753,33 @@ import Layout from '../layouts/Layout.astro';
   });
 
   // ─── F. SECTION ANIMATIONS ───
+  // Hide all animatable elements AFTER layout is calculated, then ScrollTrigger reveals them
+
+  const animTargets = [
+    ...document.querySelectorAll<HTMLElement>('.stat'),
+    ...document.querySelectorAll<HTMLElement>('.section-tag, .section-title, .section-sub'),
+    ...document.querySelectorAll<HTMLElement>('.dual-card'),
+    ...document.querySelectorAll<HTMLElement>('.feature-card'),
+    ...document.querySelectorAll<HTMLElement>('.stats-strip-item'),
+    ...document.querySelectorAll<HTMLElement>('.build-item'),
+    ...document.querySelectorAll<HTMLElement>('.spec-row'),
+    ...document.querySelectorAll<HTMLElement>('.smart-feature'),
+    ...document.querySelectorAll<HTMLElement>('.review-card'),
+    ...document.querySelectorAll<HTMLElement>('.reviews-summary'),
+    ...document.querySelectorAll<HTMLElement>('#warranty-badge, #warranty-items'),
+    ...document.querySelectorAll<HTMLElement>('.support-card'),
+    ...document.querySelectorAll<HTMLElement>('.faq-item'),
+    ...document.querySelectorAll<HTMLElement>('.contact-info, .contact-form'),
+    ...document.querySelectorAll<HTMLElement>('.cta-section'),
+  ];
+  gsap.set(animTargets, { opacity: 0 });
 
   // Stats bar
   document.querySelectorAll<HTMLElement>('.stat').forEach((el, i) => {
-    gsap.fromTo(el,
-      { opacity: 0, y: 20 },
-      {
-        opacity: 1, y: 0, duration: 0.6, delay: i * 0.1,
-        scrollTrigger: { trigger: el, start: 'top 85%', toggleActions: 'play none none none' }
-      }
-    );
+    gsap.to(el, {
+      opacity: 1, y: 0, duration: 0.6, delay: i * 0.1,
+      scrollTrigger: { trigger: el, start: 'top 95%', toggleActions: 'play none none none' }
+    });
   });
 
   // Section headers
@@ -771,7 +788,7 @@ import Layout from '../layouts/Layout.astro';
       { opacity: 0, y: 24 },
       {
         opacity: 1, y: 0, duration: 0.7, ease: 'power2.out',
-        scrollTrigger: { trigger: el, start: 'top 88%', toggleActions: 'play none none none' }
+        scrollTrigger: { trigger: el, start: 'top 95%', toggleActions: 'play none none none' }
       }
     );
   });
@@ -782,7 +799,7 @@ import Layout from '../layouts/Layout.astro';
       { opacity: 0, y: 40 },
       {
         opacity: 1, y: 0, duration: 0.7, delay: i * 0.15, ease: 'power2.out',
-        scrollTrigger: { trigger: el, start: 'top 85%', toggleActions: 'play none none none' }
+        scrollTrigger: { trigger: el, start: 'top 95%', toggleActions: 'play none none none' }
       }
     );
   });
@@ -795,7 +812,7 @@ import Layout from '../layouts/Layout.astro';
         opacity: 1, y: 0, duration: 0.6, delay: i * 0.08, ease: 'power2.out',
         scrollTrigger: {
           trigger: el,
-          start: 'top 88%',
+          start: 'top 95%',
           toggleActions: 'play none none none',
           onEnter: () => {
             const fill = el.querySelector<HTMLElement>('.feature-progress-fill');
@@ -854,7 +871,7 @@ import Layout from '../layouts/Layout.astro';
 
   ScrollTrigger.create({
     trigger: scrambleEl,
-    start: 'top 85%',
+    start: 'top 95%',
     toggleActions: 'play none none none',
     onEnter: () => {
       if (!scrambleDone) {
@@ -873,7 +890,7 @@ import Layout from '../layouts/Layout.astro';
         opacity: 1, duration: 0.6, delay: i * 0.1,
         scrollTrigger: {
           trigger: item,
-          start: 'top 85%',
+          start: 'top 95%',
           toggleActions: 'play none none none',
           onEnter: () => {
             const valEl = item.querySelector<HTMLElement>('.stats-strip-value');
@@ -905,7 +922,7 @@ import Layout from '../layouts/Layout.astro';
       { opacity: 0, x: -30 },
       {
         opacity: 1, x: 0, duration: 0.6, delay: i * 0.1, ease: 'power2.out',
-        scrollTrigger: { trigger: el, start: 'top 88%', toggleActions: 'play none none none' }
+        scrollTrigger: { trigger: el, start: 'top 95%', toggleActions: 'play none none none' }
       }
     );
   });
@@ -917,7 +934,7 @@ import Layout from '../layouts/Layout.astro';
       { opacity: 0 },
       {
         opacity: 1, duration: 0.8,
-        scrollTrigger: { trigger: buildImg, start: 'top 85%', toggleActions: 'play none none none' }
+        scrollTrigger: { trigger: buildImg, start: 'top 95%', toggleActions: 'play none none none' }
       }
     );
   }
@@ -928,7 +945,7 @@ import Layout from '../layouts/Layout.astro';
       { opacity: 0, x: -20 },
       {
         opacity: 1, x: 0, duration: 0.5, delay: i * 0.04, ease: 'power2.out',
-        scrollTrigger: { trigger: el, start: 'top 88%', toggleActions: 'play none none none' }
+        scrollTrigger: { trigger: el, start: 'top 95%', toggleActions: 'play none none none' }
       }
     );
   });
@@ -939,7 +956,7 @@ import Layout from '../layouts/Layout.astro';
       { opacity: 0, y: 30 },
       {
         opacity: 1, y: 0, duration: 0.6, delay: i * 0.1, ease: 'power2.out',
-        scrollTrigger: { trigger: el, start: 'top 88%', toggleActions: 'play none none none' }
+        scrollTrigger: { trigger: el, start: 'top 95%', toggleActions: 'play none none none' }
       }
     );
   });
@@ -950,7 +967,7 @@ import Layout from '../layouts/Layout.astro';
       { opacity: 0, y: 40 },
       {
         opacity: 1, y: 0, duration: 0.7, delay: i * 0.15, ease: 'power2.out',
-        scrollTrigger: { trigger: el, start: 'top 88%', toggleActions: 'play none none none' }
+        scrollTrigger: { trigger: el, start: 'top 95%', toggleActions: 'play none none none' }
       }
     );
   });
@@ -964,7 +981,7 @@ import Layout from '../layouts/Layout.astro';
         opacity: 1, y: 0, duration: 0.7,
         scrollTrigger: {
           trigger: reviewsSummary,
-          start: 'top 88%',
+          start: 'top 95%',
           toggleActions: 'play none none none',
           onEnter: () => {
             reviewsSummary.querySelectorAll<HTMLElement>('.review-bar-fill').forEach(fill => {
@@ -984,7 +1001,7 @@ import Layout from '../layouts/Layout.astro';
       { opacity: 0, scale: 0.8 },
       {
         opacity: 1, scale: 1, duration: 0.8, ease: 'elastic.out(1, 0.5)',
-        scrollTrigger: { trigger: warrantyBadge, start: 'top 85%', toggleActions: 'play none none none' }
+        scrollTrigger: { trigger: warrantyBadge, start: 'top 95%', toggleActions: 'play none none none' }
       }
     );
   }
@@ -996,7 +1013,7 @@ import Layout from '../layouts/Layout.astro';
       { opacity: 0, x: 30 },
       {
         opacity: 1, x: 0, duration: 0.7, ease: 'power2.out',
-        scrollTrigger: { trigger: warrantyItems, start: 'top 85%', toggleActions: 'play none none none' }
+        scrollTrigger: { trigger: warrantyItems, start: 'top 95%', toggleActions: 'play none none none' }
       }
     );
   }
@@ -1007,7 +1024,7 @@ import Layout from '../layouts/Layout.astro';
       { opacity: 0, y: 30 },
       {
         opacity: 1, y: 0, duration: 0.6, delay: i * 0.12, ease: 'power2.out',
-        scrollTrigger: { trigger: el, start: 'top 88%', toggleActions: 'play none none none' }
+        scrollTrigger: { trigger: el, start: 'top 95%', toggleActions: 'play none none none' }
       }
     );
   });
@@ -1018,7 +1035,7 @@ import Layout from '../layouts/Layout.astro';
       { opacity: 0, y: 20 },
       {
         opacity: 1, y: 0, duration: 0.5, delay: i * 0.07, ease: 'power2.out',
-        scrollTrigger: { trigger: el, start: 'top 90%', toggleActions: 'play none none none' }
+        scrollTrigger: { trigger: el, start: 'top 95%', toggleActions: 'play none none none' }
       }
     );
   });
@@ -1031,7 +1048,7 @@ import Layout from '../layouts/Layout.astro';
       { opacity: 0, x: -30 },
       {
         opacity: 1, x: 0, duration: 0.7, ease: 'power2.out',
-        scrollTrigger: { trigger: contactInfo, start: 'top 85%', toggleActions: 'play none none none' }
+        scrollTrigger: { trigger: contactInfo, start: 'top 95%', toggleActions: 'play none none none' }
       }
     );
   }
@@ -1040,7 +1057,7 @@ import Layout from '../layouts/Layout.astro';
       { opacity: 0, x: 30 },
       {
         opacity: 1, x: 0, duration: 0.7, ease: 'power2.out',
-        scrollTrigger: { trigger: contactForm, start: 'top 85%', toggleActions: 'play none none none' }
+        scrollTrigger: { trigger: contactForm, start: 'top 95%', toggleActions: 'play none none none' }
       }
     );
   }
@@ -1053,7 +1070,7 @@ import Layout from '../layouts/Layout.astro';
       { opacity: 0 },
       {
         opacity: 1, duration: 0.8,
-        scrollTrigger: { trigger: ctaSection, start: 'top 85%', toggleActions: 'play none none none' }
+        scrollTrigger: { trigger: ctaSection, start: 'top 95%', toggleActions: 'play none none none' }
       }
     );
   }
